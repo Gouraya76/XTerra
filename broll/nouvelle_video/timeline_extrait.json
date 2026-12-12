@@ -1,0 +1,6 @@
+{"end": 10.8, "size": "1080x1920", "shots": [
+ [0.0, "img/04_tajani_sommet.jpg", {"fx": 0.55, "fy": 0.4}],
+ [2.9, "img/05_navire_en_feu.jpg"],
+ [5.7, "img/02_carte_mediterranee.jpg", {"fx": 0.35, "fy": 0.5}],
+ [7.4, "img/03_carte_libye.jpg", {"fx": 0.72, "fy": 0.3}]
+]}
