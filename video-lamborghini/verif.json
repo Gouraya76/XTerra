@@ -1,0 +1,309 @@
+{
+ "0": {
+  "dur": 19.4,
+  "ratio": 0.987,
+  "errs": [
+   [
+    "cinq",
+    "5"
+   ]
+  ],
+  "hyp": " Un homme qui fabriquait des tracteurs a créé la voiture la plus folle de la planète, et tout a commencé par une dispute avec Enzo Ferrari.  Aujourd'hui, Lamborghini livre plus de 10 000 voitures par an.  Mais pour en arriver là, il a fallu une insulte, une faillite et 5 changements de propriétaire.  Voici l'histoire vraie de Lamborghini, et reste jusqu'au bout parce que la fin de l'histoire, presque personne ne la connaît."
+ },
+ "1": {
+  "dur": 12.6,
+  "ratio": 0.97,
+  "errs": [
+   [
+    "naît",
+    "n est"
+   ]
+  ],
+  "hyp": " Le 28 avril 1916, dans un petit village du nord de l'Italie,  n'est Ferruccio Lamborghini.  Ses parents sont des paysans, lui ce n'est pas la terre qui l'intéresse.  C'est les moteurs.  Gamin, il passe ses journées à démonter tout ce qui a des pièces mécaniques."
+ },
+ "2": {
+  "dur": 16.7,
+  "ratio": 1.0,
+  "errs": [],
+  "hyp": " Pendant la Seconde Guerre mondiale, il devient mécanicien dans l'armée de l'air italienne sur l'île de Rhodes.  Là-bas, il n'a presque rien. Pas de pièces, pas d'outils.  Alors il apprend à réparer n'importe quoi avec n'importe quoi.  Fait prisonnier, il ne rentre en Italie qu'en 1947.  Et cette débrouille, il ne va jamais l'oublier."
+ },
+ "3": {
+  "dur": 37.6,
+  "ratio": 0.965,
+  "errs": [
+   [
+    "tracteurs",
+    "tracteur"
+   ],
+   [
+    "ses",
+    "ces"
+   ],
+   [
+    "à",
+    "a"
+   ],
+   [
+    "chaudières",
+    "chaudière"
+   ],
+   [
+    "climatiseurs",
+    "climatiseur"
+   ]
+  ],
+  "hyp": " Après la guerre, l'Italie est à genoux. Les paysans ont besoin de machines, mais ils n'ont pas d'argent.  Ferruccio a une idée simple, récupérer les vieux véhicules militaires abandonnés et les transformer en tracteur.  En 1948, il crée Lamborghini Trattori.  Ces tracteurs sont solides, pas chers et ils se vendent par milliers.  En quelques années, le fils de paysans devient l'un des hommes les plus riches d'Italie.  Et il ne s'arrête pas là.  A la fin des années 50, il lance aussi une entreprise de chaudière et de climatiseur.  Encore un succès.  Il veut même fabriquer des hélicoptères, mais l'État italien refuse de lui donner l'autorisation.  Ferruccio déteste qu'on lui dise non, et tu vas voir que ça va devenir une habitude.  Ferruccio a maintenant tout. L'argent, les usines, la réputation."
+ },
+ "4": {
+  "dur": 22.2,
+  "ratio": 0.989,
+  "errs": [
+   [
+    "10",
+    "dix"
+   ]
+  ],
+  "hyp": " Et quand on est riche en Italie dans les années 50, on s'achète des voitures de sport.  Ferruccio collectionne les Maserati, les Jaguar et surtout les Ferrari.  Mais sa Ferrari a un problème. L'embrayage lâche tout le temps.  En la démontant, il découvre un détail qui le rend fou.  La pièce qui casse, c'est presque la même que celle de ses tracteurs.  Sauf que chez Ferrari, elle est vendue dix fois plus cher.  Alors il la remplace par une pièce de ses tracteurs. Et ça marche."
+ },
+ "5": {
+  "dur": 17.7,
+  "ratio": 1.0,
+  "errs": [],
+  "hyp": " Alors il va voir Enzo Ferrari en personne pour lui proposer de l'aider à corriger le problème.  Selon la légende, Enzo lui répond.  Toi, tu sais conduire des tracteurs, laisse les Ferrari à ceux qui savent les conduire.  Personne ne sait si la phrase exacte a vraiment été prononcée.  Mais une chose est sûre, Ferruccio repart avec une idée en tête.  Faire mieux que Ferrari."
+ },
+ "6": {
+  "dur": 24.5,
+  "ratio": 0.909,
+  "errs": [
+   [
+    "il fonde automobili",
+    "ils fondent automobilis"
+   ],
+   [
+    "bolognese",
+    "bolognaise"
+   ],
+   [
+    "il recrute",
+    "ils recrutent"
+   ],
+   [
+    "il choisit",
+    "ils choisissent"
+   ]
+  ],
+  "hyp": " En 1963, ils fondent Automobilis Lamborghini, à Sant'Agata Bolognaise, à quelques kilomètres de Maranello, la ville de Ferrari.  Ils recrutent les meilleurs Giotto Bizzarrini, un ancien ingénieur de Ferrari pour dessiner un moteur V12, et une équipe de jeunes ingénieurs de moins de 30 ans.  Pour l'emblème, ils choisissent un taureau, d'abord parce qu'il est né sous le signe du taureau, ensuite parce qu'il est passionné de Corrida.  Le message est clair, face au cheval cabré de Ferrari, il y aura un taureau."
+ },
+ "7": {
+  "dur": 30.6,
+  "ratio": 1.0,
+  "errs": [],
+  "hyp": " Tout va très vite.  En octobre 1963, à peine quelques mois après la création de la marque, Lamborghini présente  son premier prototype au salon de Turin, la 350 GTV.  Mais il y a un problème, le moteur n'est pas prêt.  La voiture est donc exposée sans moteur, capot bien fermé pour que personne ne s'en rende compte.  Puis, en 1964, sort la première Lamborghini de série, la 350 GT.  Elle est élégante, rapide, confortable, mais elle se vend à peine à 120 exemplaires.  Pour exister face à Ferrari, il faut frapper beaucoup plus fort."
+ },
+ "8": {
+  "dur": 24.0,
+  "ratio": 0.957,
+  "errs": [
+   [
+    "wallace",
+    "wallis"
+   ],
+   [
+    "ils dessinent",
+    "il dessine"
+   ],
+   [
+    "voiture",
+    "voitures"
+   ]
+  ],
+  "hyp": " Et le plus fou, c'est que l'idée qui va tout changer ne vient pas de Ferruccio.  Elle vient de trois jeunes de son équipe.  Gian Paolo Dallara, Paolo Stanzani et Bob Wallis, un pilote d'essai néo-zélandais.  Le soir, après leurs heures de travail, il dessine en secret un châssis de voitures de course avec le moteur au milieu.  Ferruccio, lui, voulait des voitures de luxe confortables et sages.  Mais quand il voit le projet, il comprend une chose.  Ça, c'est la meilleure publicité du monde.  Il dit oui."
+ },
+ "9": {
+  "dur": 54.9,
+  "ratio": 0.99,
+  "errs": [
+   [
+    "marcello",
+    "marcelo"
+   ],
+   [
+    "taureaux",
+    "taureau"
+   ]
+  ],
+  "hyp": " Et en mars 1966, au salon de Genève, Lamborghini frappe.  Sur le stand, une voiture que personne n'a jamais vue, la Miura.  Dessinée par Marcelo Gandini chez Bertone, elle est basse, large, avec un moteur V12 placé en plein milieu,  derrière le conducteur, comme sur une voiture de course.  Et pour que tout rentre, le V12 est monté en travers, une astuce empruntée à une toute petite voiture anglaise, la Mini.  Le public est sous le choc. Les commandes tombent avant même qu'elle soit prête.  Quelques semaines plus tard, pendant le grand prix de Monaco, Ferruccio installe la Miura devant le casino de Monte Carlo, moteur allumé.  En quelques minutes, la foule bloque toute la place. Plus personne ne regarde les voitures de course.  Tout le monde regarde le taureau.  Aujourd'hui, on la considère comme la toute première supercar de l'histoire.  Son nom, celui d'une célèbre race de taureau de combat.  Et ce n'est pas un hasard depuis presque toutes les Lamborghini portent le nom d'un taureau.  Murciélago, Gallardo, Aventador, Huracán, Urus.  Derrière chaque nom, il y a l'histoire d'un taureau célèbre."
+ },
+ "10": {
+  "dur": 24.2,
+  "ratio": 0.951,
+  "errs": [
+   [
+    "quatre places",
+    "4 place"
+   ],
+   [
+    "urraco",
+    "uraco"
+   ],
+   [
+    "porsche",
+    "porches"
+   ]
+  ],
+  "hyp": " En 1968, la marque sort aussi l'Espada, une vraie 4 place, assez rapide pour faire peur à une Ferrari,  assez grande pour emmener toute la famille.  Elle se vend à plus de 1200 exemplaires, un énorme succès pour l'époque.  Lamborghini n'est plus un caprice de millionnaire, c'est devenu un vrai constructeur.  En 1970, elle présente même l'URACO, une Lamborghini plus petite, avec un moteur V8,  pour aller chercher les clients des porches et des petites Ferrari."
+ },
+ "11": {
+  "dur": 26.4,
+  "ratio": 0.985,
+  "errs": [
+   [
+    "piémont",
+    "pied mont"
+   ]
+  ],
+  "hyp": " Huit ans plus tard, Lamborghini recommence.  En 1974, la Countach entre en production.  Une forme de coin, des portes qui s'ouvrent vers le ciel, un look de vaisseau spatial.  Son nom vient d'une expression du pied-mont qu'on lâche quand on voit quelque chose d'incroyable.  Plus tard, on lui ajoute un énorme aileron arrière.  Il la ralentit plus qu'autre chose, mais tout le monde le veut.  Pendant 16 ans, la Countach sera le poster accroché dans la chambre de millions d'enfants.  Et toi, c'était quoi le poster dans ta chambre ?  Dis-le-moi en commentaire."
+ },
+ "12": {
+  "dur": 28.3,
+  "ratio": 0.945,
+  "errs": [
+   [
+    "tracteurs",
+    "tracteur"
+   ],
+   [
+    "tracteurs",
+    "tracteur"
+   ],
+   [
+    "toutes ses parts",
+    "toute sépare"
+   ],
+   [
+    "viticole",
+    "viticol"
+   ]
+  ],
+  "hyp": " Mais pendant que les voitures font rêver, les affaires s'effondrent.  Au début des années 70, une énorme commande de tracteur pour la Bolivie est annulée après un coup d'état.  Puis arrive le choc pétrolier de 1973.  L'essence devient hors de prix, et plus personne ne veut acheter de V12.  Ferruccio vend son entreprise de tracteur, puis, petit à petit, toute sépare de Lamborghini.  En 1974, il quitte définitivement la marque qui porte son nom.  Il part s'installer dans un domaine viticol, au bord d'un lac, et il fait du vin.  Il ne reviendra jamais."
+ },
+ "13": {
+  "dur": 55.3,
+  "ratio": 0.97,
+  "errs": [
+   [
+    "kilomètres heure",
+    "kmh"
+   ],
+   [
+    "marcello",
+    "marcelo"
+   ],
+   [
+    "countach",
+    "countache"
+   ],
+   [
+    "countach",
+    "countache"
+   ],
+   [
+    "retiens",
+    "retient"
+   ]
+  ],
+  "hyp": " Sans lui, Lamborghini plonge. En 1978, l'entreprise fait faillite. La marque passe de main en main.  Des investisseurs suisses, puis deux frères français, puis en 1987, le géant américain Chrysler.  C'est l'époque de la Diablo, la première Lamborghini à dépasser les 320 kmh.  Son nom, le diable, vient lui aussi d'un taureau célèbre du XIXe siècle.  Et son dessin à l'origine est signé Marcelo Gandini, le père de la Miura et de la Countache.  C'est aussi l'époque d'un véhicule complètement fou. Le LM002.  Un énorme tout-terrain avec le moteur V12 de la Countache.  On le surnomme le Rambo Lambo. Il n'en sera fabriqué qu'environ 300.  Mais retient bien ce modèle parce qu'il va revenir dans l'histoire.  Puis, en 1994, la marque est rachetée par des investisseurs indonésiens.  En 30 ans, Lamborghini a failli disparaître plusieurs fois.  Et Ferruccio, pendant ce temps-là, il regarde tout ça de loin depuis ses vignes.  Il meurt le 20 février 1993 à 76 ans. Il ne verra jamais ce que sa marque va devenir."
+ },
+ "14": {
+  "dur": 57.9,
+  "ratio": 0.972,
+  "errs": [
+   [
+    "ère",
+    "air"
+   ],
+   [
+    "kilomètres heure",
+    "kmh"
+   ],
+   [
+    "kilomètres",
+    "km"
+   ],
+   [
+    "padoue",
+    "padou"
+   ],
+   [
+    "2",
+    "deux"
+   ]
+  ],
+  "hyp": " Et puis, en 1998, tout change. Audi du groupe Volkswagen rachète Lamborghini.  Les Allemands apportent ce qui manquait depuis le départ de l'argent, de la rigueur et de la qualité.  En 2001 sort la Murciélago, la première Lamborghini de l'air Audi.  Son nom vient d'un taureau qui, en 1879, a tellement impressionné la foule par son courage qu'on lui a laissé la vie sauve.  En 2003, la Gallardo devient la Lamborghini la plus vendue de l'histoire à l'époque, avec plus de 14 000 exemplaires.  En 2011 arrive l'Aventador, un V12 de 700 chevaux, de 0 à 100 kmh en moins de 3 secondes.  En 2013, pour fêter ses 50 ans, la marque présente la Veneno, seulement 3 exemplaires vendus à des clients à 3 millions d'euros chacun.  Et en 2014, l'Huracán remplace la Gallardo.  Avec son V10, elle devient l'une des Lamborghini les plus vendues de tous les temps.  La police italienne en a même une.  En 2020, elle a transporté un rein pour une greffe, près de 500 km de padou à Rome en à peine deux heures.  Le rêve de Ferruccio est enfin devenu une vraie entreprise."
+ },
+ "15": {
+  "dur": 46.3,
+  "ratio": 0.925,
+  "errs": [
+   [
+    "l aurochs",
+    "lorox"
+   ],
+   [
+    "taureaux",
+    "tauraux"
+   ],
+   [
+    "10014",
+    "10 014"
+   ],
+   [
+    "10000",
+    "10 000"
+   ],
+   [
+    "1015",
+    "1 015"
+   ],
+   [
+    "10600",
+    "10 600"
+   ],
+   [
+    "10000",
+    "10 000"
+   ],
+   [
+    "des tracteurs",
+    "détracteur"
+   ]
+  ],
+  "hyp": " Et en 2018, Lamborghini fait un choix que beaucoup de fans détestent, un SUV, l'URUS.  Tu te souviens du LM002, le Rambo Lambo ?  L'URUS, c'est son héritier.  Son nom vient de LOROX, l'ancêtre sauvage de tous les tauraux.  Les puristes crient au scandale.  Mais l'URUS devient le modèle le plus vendu de toute l'histoire de la marque.  Résultat, en 2023, Lamborghini livre 10.014 voitures.  C'est la première fois qu'elle dépasse la barre des 10.000.  Son chiffre d'affaires atteint 2,66 milliards d'euros.  Et la même année, elle présente la Revuelto, un V12 hybride de 1.015 chevaux.  En 2024, elle bat encore son record avec plus de 10.600 voitures livrées.  Et elle dévoile la Temerario, un V8 hybride de plus de 900 chevaux qui monte jusqu'à 10.000 tours par minute.  Ferruccio, l'homme détracteur, n'aurait jamais imaginé ça."
+ },
+ "16": {
+  "dur": 25.3,
+  "ratio": 0.982,
+  "errs": [
+   [
+    "à",
+    "a"
+   ],
+   [
+    "rivales",
+    "rivals"
+   ]
+  ],
+  "hyp": " Alors, retiens bien ça. Un fils de paysans à qui on a dit de rester sur ses tracteurs  a construit l'une des marques les plus désirées au monde.  Il n'a pas eu peur de se mesurer au plus grand.  Et même quand tout s'est effondré, son nom, lui, est resté.  Quand Enzo Ferrari l'a pris de haut, il aurait pu s'énerver et en rester là.  A la place, il a construit quelque chose.  Aujourd'hui, Lamborghini et Ferrari sont toujours rivals.  Et chaque fois qu'une Lamborghini passe dans la rue, tout le monde se retourne.  Pas mal pour un simple fabricant de tracteurs."
+ },
+ "17": {
+  "dur": 21.9,
+  "ratio": 0.989,
+  "errs": [
+   [
+    "crew",
+    "cou"
+   ]
+  ],
+  "hyp": " Et si toi aussi tu aimes les voitures, j'ai un truc pour toi.  J'ai créé une application qui regroupe tous les passionnés d'auto, J-TRACK.  Tu peux y créer ton cou, montrer ton garage, voir les rassemblements et les convois autour de toi,  et retrouver ta team sur la carte en direct.  L'application arrive très bientôt sur l'App Store et sur Google Play.  Abonne-toi à la chaîne pour être prévenu de sa sortie.  Et dis-moi en commentaire, c'est quoi, toi, la Lamborghini de tes rêves ?"
+ }
+}

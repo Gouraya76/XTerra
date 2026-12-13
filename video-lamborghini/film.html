@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000;color:#fff;font-family:Inter,sans-serif}
+#f{position:relative;width:1920px;height:1080px;overflow:hidden;background:#050505}
+.L{position:absolute;inset:0;will-change:transform}
+.L img{width:100%;height:100%;object-fit:cover;display:block}
+.a{position:absolute}
+#S{position:absolute;inset:0}
+.disp{font-family:"Inter Display";font-weight:900;letter-spacing:-.045em;line-height:.88}
+.ser{font-family:Caladea,serif;font-style:italic;font-weight:400}
+.mono{font-family:"JetBrains Mono";letter-spacing:.22em;text-transform:uppercase;font-size:16px}
+.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(18px) saturate(140%);border:1px solid rgba(255,255,255,.22);border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.grain{position:absolute;inset:-20px;pointer-events:none;opacity:.2;mix-blend-mode:overlay;z-index:90;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.vig{position:absolute;inset:0;z-index:89;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.72) 100%)}
+.bug{position:absolute;left:54px;top:46px;z-index:96;display:flex;gap:12px;align-items:center;opacity:.9}
+.bug b{font:900 20px "Inter Display";letter-spacing:.12em}.bug i{font:500 12px "JetBrains Mono";letter-spacing:.32em;opacity:.7;font-style:normal}
+.cred{position:absolute;right:54px;bottom:40px;z-index:96;font:500 12px "JetBrains Mono";opacity:.5;letter-spacing:.08em}
+.sub{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);z-index:97;max-width:1400px;text-align:center;font:700 38px Inter;line-height:1.25;text-shadow:0 2px 12px rgba(0,0,0,.9),0 0 3px #000}
+</style></head><body><div id="f"><div id="S"></div><div class="vig"></div><div class="grain" id="gr"></div><div class="bug"><b>LE J</b><i>MOTORS</i></div><div class="cred" id="cr"></div><div class="sub" id="sb"></div></div><script>
+const S=document.getElementById('S');let PLAN=null,cur=-1,parts=[];
+const G='#F5C542',R='#ff3b3b',O='#ff6a1a',GOLD='#d9b36a';
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const io=(p,a,b)=>ease(cl((p-a)/(b-a)));
+// ---------- gabarits de plans ----------
+// chaque gabarit renvoie le HTML et une fonction u(p, t) qui anime (p = 0..1 dans le plan, t = secondes dans le plan)
+const T={
+still(s){return{h:`<div class="L" id="k"><img src="a/${s.src}"></div>`,u(p){q('#k').style.transform=`scale(${1+.07*p})`;}}},
+photo(s){const z0=s.z0??1.06,z1=s.z1??1.16;return{h:`<div class="L" id="k" style="transform-origin:${s.o||'center'}"><img src="a/${s.src}" style="object-position:${s.pos||'center'};filter:${s.f||'contrast(1.12) saturate(1.05) brightness(.72)'}"></div>
+ <div class="L" style="background:linear-gradient(0deg,rgba(0,0,0,.8),transparent 50%)"></div>${cap(s)}`,
+ u(p){q('#k').style.transform=`translateX(${(s.dx||0)*p}px) scale(${z0+(z1-z0)*p})`;capU(p);}}},
+photocut(s){// photo + texte derrière le sujet détouré (même cadrage)
+ const fl=s.f||'contrast(1.15) saturate(1.1) brightness(.62)';return{h:`<div class="L" id="k" style="transform-origin:${s.pos||'center'}"><img src="a/${s.src}" style="object-position:${s.pos||'center'};filter:${fl}"></div>
+ <div class="L" style="background:linear-gradient(0deg,rgba(0,0,0,.8),transparent 45%)"></div>
+ <div class="a disp" id="bt" style="left:0;right:0;top:${s.top||300}px;text-align:center;font-size:${s.size||300}px;color:${s.c||'#fff'}">${s.text}</div>
+ <div class="L" id="kc" style="transform-origin:${s.pos||'center'}"><img src="a/${s.cut}" style="object-position:${s.pos||'center'};filter:${fl}"></div>${cap(s)}`,
+ u(p){const z=`scale(${1.04+.06*p})`;q('#k').style.transform=z;q('#kc').style.transform=z;const b=q('#bt');b.style.opacity=io(p,.02,.18);b.style.transform=`translateY(${(1-io(p,.02,.22))*60}px) scale(${1+.04*p})`;capU(p);}}},
+stage(s){return{h:`<div class="L" style="background:radial-gradient(ellipse at 50% 80%,${s.bg||'#2a1a08'},#050505 62%)"></div>
+ <div class="a disp" id="bt" style="left:0;right:0;top:${s.top||120}px;text-align:center;font-size:${s.size||400}px;color:${s.c||'#fff'}">${s.text}</div>
+ <img class="a" id="ct" src="a/${s.cut}" style="${s.css};filter:drop-shadow(0 50px 50px rgba(0,0,0,.9)) contrast(1.1) brightness(.95)">${cap(s)}`,
+ u(p){const b=q('#bt');b.style.opacity=io(p,0,.15);b.style.transform=`scale(${1.08-.08*io(p,0,.3)})`;q('#ct').style.transform=`translateX(${(1-io(p,.05,.35))*(s.from??500)}px) scale(${1+.05*p})`;q('#ct').style.opacity=io(p,.05,.2);capU(p);}}},
+kin(s){// typo animée : petit label, gros titre, phrase
+ const bg=s.src?`<div class="L" id="k"><img src="a/${s.src}" style="filter:${s.f||'blur(14px) brightness(.35) saturate(.9)'};object-position:${s.pos||'center'}"></div>`:`<div class="L" style="background:radial-gradient(ellipse at 50% 60%,${s.bg||'#1d1408'},#050505 65%)"></div>`;
+ return{h:bg+`<div class="a" style="left:0;right:0;top:${s.top||330}px;text-align:center">
+ ${s.l?`<div class="mono" id="k1" style="color:${s.lc||GOLD}">${s.l}</div>`:''}
+ <div class="disp" id="k2" style="font-size:${s.size||170}px;margin-top:22px;color:${s.c||'#fff'}">${s.t}</div>
+ ${s.s?`<div class="ser" id="k3" style="font-size:${s.ss||56}px;margin-top:26px;opacity:.95">${s.s}</div>`:''}</div>`,
+ u(p,t){if(q('#k'))q('#k').style.transform=`scale(${1.1+.06*p})`;[['#k1',0,.12],['#k2',.04,.2],['#k3',.14,.32]].forEach(([id,a,b])=>{const e=q(id);if(e){e.style.opacity=io(p,a,b);e.style.transform=`translateY(${(1-io(p,a,b))*40}px)`;}});const k2=q('#k2');if(k2)k2.style.letterSpacing=`${-0.045+0.01*p}em`;}}},
+count(s){// compteur de chiffres
+ return{h:`<div class="L" style="background:radial-gradient(ellipse at 50% 60%,${s.bg||'#1d1408'},#050505 65%)"></div>${s.src?`<div class="L" id="k" style="opacity:.35"><img src="a/${s.src}" style="filter:blur(10px) brightness(.5)"></div>`:''}
+ <div class="a" style="left:0;right:0;top:${s.top||300}px;text-align:center"><div class="mono" style="color:${s.lc||GOLD}">${s.l||''}</div>
+ <div class="disp" id="n" style="font-size:${s.size||260}px;margin-top:20px;color:${s.c||'#fff'}"></div><div class="ser" style="font-size:54px;margin-top:20px">${s.s||''}</div></div>`,
+ u(p){const v=s.v*io(p,.02,.45);const n=s.dec?v.toFixed(s.dec).replace('.',','):Math.round(v).toLocaleString('fr-FR').replace(/ | /g,' ');q('#n').textContent=(s.pre||'')+n+(s.suf||'');}}},
+cards(s){// cartes en verre qui arrivent une par une
+ return{h:`${s.src?`<div class="L" id="k"><img src="a/${s.src}" style="filter:blur(16px) brightness(.35)"></div>`:`<div class="L" style="background:radial-gradient(ellipse at 50% 60%,#16182a,#050505 65%)"></div>`}
+ <div class="a" style="left:0;right:0;top:${s.top||200}px;text-align:center"><div class="mono" style="color:${s.lc||GOLD}">${s.l||''}</div><div class="disp" style="font-size:${s.size||90}px;margin-top:18px">${s.t||''}</div></div>
+ <div class="a" style="left:0;right:0;top:${s.ctop||520}px;display:flex;justify-content:center;gap:34px">${s.items.map((it,i)=>`<div class="glass" id="c${i}" style="padding:28px 34px;min-width:360px"><div class="mono" style="font-size:13px;opacity:.7">${it[0]}</div><div style="font:700 36px Inter;margin-top:10px">${it[1]}</div>${it[2]?`<div style="font:400 20px Inter;opacity:.75;margin-top:8px">${it[2]}</div>`:''}</div>`).join('')}</div>`,
+ u(p){s.items.forEach((_,i)=>{const e=q('#c'+i),a=.08+i*.12;e.style.opacity=io(p,a,a+.12);e.style.transform=`translateY(${(1-io(p,a,a+.15))*60}px)`;});if(q('#k'))q('#k').style.transform=`scale(${1.1+.05*p})`;}}},
+timeline(s){// frise des propriétaires
+ const n=s.items.length;return{h:`<div class="L" style="background:radial-gradient(ellipse at 50% 60%,#1a0a0a,#050505 65%)"></div>
+ <div class="a mono" style="left:0;right:0;top:170px;text-align:center;color:${R}">${s.l}</div>
+ <div class="a" id="bar" style="left:160px;top:540px;height:4px;width:0;background:linear-gradient(90deg,${R},${G})"></div>
+ ${s.items.map((it,i)=>{const x=160+i*(1600/(n-1));return `<div class="a" id="d${i}" style="left:${x-70}px;top:${i%2?580:340}px;width:140px;text-align:center"><div class="disp" style="font-size:52px;color:${i==n-1?G:'#fff'}">${it[0]}</div><div style="font:500 20px Inter;margin-top:10px;opacity:.85;line-height:1.3">${it[1]}</div></div><div class="a" id="p${i}" style="left:${x-9}px;top:532px;width:18px;height:18px;border-radius:50%;background:${i==n-1?G:'#fff'}"></div>`}).join('')}`,
+ u(p){q('#bar').style.width=1600*io(p,.03,.85)+'px';s.items.forEach((_,i)=>{const a=.03+.82*i/(n-1);['#d','#p'].forEach(k=>{const e=q(k+i);e.style.opacity=io(p,a,a+.06);});q('#d'+i).style.transform=`translateY(${(1-io(p,a,a+.08))*30}px)`;});}}},
+map(s){// carte 2D : points et liaisons
+ return{h:`<div class="L" style="background:radial-gradient(ellipse at 55% 50%,#14202a,#04070a 70%)"></div>
+ <div class="L" style="opacity:.16;background-image:radial-gradient(circle,#9fd4ff 1.2px,transparent 1.6px);background-size:24px 24px"></div>
+ <svg class="a" width="1920" height="1080" style="left:0;top:0">${(s.links||[]).map((l,i)=>{const A=s.pts[l[0]],B=s.pts[l[1]];return `<path id="l${i}" d="M${A[1]} ${A[2]} Q ${(A[1]+B[1])/2} ${Math.min(A[2],B[2])-160} ${B[1]} ${B[2]}" fill="none" stroke="${l[2]||G}" stroke-width="4" stroke-dasharray="2000" stroke-dashoffset="2000"/>`}).join('')}
+ ${s.pts.map((pt,i)=>`<g id="g${i}"><circle cx="${pt[1]}" cy="${pt[2]}" r="13" fill="${pt[3]||'#fff'}"/><circle cx="${pt[1]}" cy="${pt[2]}" r="40" fill="none" stroke="${pt[3]||'#fff'}" stroke-opacity=".4" stroke-width="2"/></g>`).join('')}</svg>
+ ${s.pts.map((pt,i)=>`<div class="a mono" id="t${i}" style="left:${pt[1]+34}px;top:${pt[2]-12}px;font-size:20px;color:${pt[3]||'#fff'}">${pt[0]}</div>`).join('')}
+ <div class="a" style="left:110px;bottom:130px"><div class="mono" style="color:${GOLD}">${s.l||''}</div><div class="disp" style="font-size:110px;margin-top:14px">${s.t||''}</div>${s.s?`<div class="ser" style="font-size:50px;margin-top:18px">${s.s}</div>`:''}</div>`,
+ u(p){s.pts.forEach((_,i)=>{const a=.05+i*.12;q('#g'+i).style.opacity=io(p,a,a+.08);q('#t'+i).style.opacity=io(p,a+.03,a+.1);});(s.links||[]).forEach((_,i)=>{q('#l'+i).style.strokeDashoffset=2000*(1-io(p,.2+i*.15,.6+i*.15));});}}},
+};
+function cap(s){return s.cap?`<div class="a" id="cp" style="left:110px;bottom:${s.cb||150}px;max-width:1100px"><div class="mono" style="color:${s.lc||GOLD}">${s.capl||''}</div><div class="${s.capd?'disp':'ser'}" style="font-size:${s.capd?96:58}px;margin-top:12px">${s.cap}</div></div>`:''}
+function capU(p){const e=q('#cp');if(e){e.style.opacity=io(p,.08,.22);e.style.transform=`translateY(${(1-io(p,.08,.25))*30}px)`;}}
+const q=s=>S.querySelector(s);
+window.setup=async(plan)=>{PLAN=plan;await document.fonts.load('900 40px "Inter Display"');await document.fonts.load('italic 40px Caladea');await document.fonts.load('16px "JetBrains Mono"');};
+window.render=async(time)=>{// time en secondes dans le film
+ const sh=PLAN.shots;let i=sh.findIndex(s=>time>=s.t0&&time<s.t1);if(i<0)i=sh.length-1;const s=sh[i];
+ if(i!==cur){cur=i;const g=T[s.type](s);S.innerHTML=g.h;S._u=g.u;document.getElementById('cr').textContent=s.cr||'';
+  await Promise.all([...S.querySelectorAll('img')].map(im=>im.decode().catch(()=>{})));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));}
+ const lt=time-s.t0,p=lt/(s.t1-s.t0);S._u(p,lt);
+ // petit « punch » à chaque coupe
+ const k=cl(lt/0.35);S.style.transform=`scale(${1+.035*(1-ease(k))})`;S.style.filter=lt<0.12?`brightness(${1+1.2*(1-lt/0.12)})`:'none';
+ document.getElementById('gr').style.transform=`translate(${(time*37%20)-10}px,${(time*53%20)-10}px)`;
+ // sous-titres
+ const w=PLAN.subs.find(x=>time>=x[0]&&time<x[1]);document.getElementById('sb').textContent=w?w[2]:'';
+};
+</script></body></html>
