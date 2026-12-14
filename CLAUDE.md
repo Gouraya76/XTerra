@@ -7,3 +7,18 @@
   pas » sans avoir cherché.
 - **Annuaire de ~1 400 API gratuites** (dépôt public-apis) : skill `apis-gratuites` (script `chercher_api.py`). À utiliser
   **tout le temps**, dès qu'une demande a besoin de données ou d'un service extérieur. Jamais de clé dans le chat.
+
+## Savoir-faire appris de deux créateurs (14/12/2026, demande de Jilani)
+Jilani a fait analyser en entier deux comptes TikTok (@aston_4boys : vlog, caméra, montage, son, couleur ; @koeurtis77kg :
+finance d'entreprise, carrière, argent personnel, IA) et veut que **toutes les sessions s'en servent chaque fois que c'est utile**.
+Skills à lire avant d'agir dans ces domaines :
+- `vlog-tournage-montage` : préparer un tournage, liste de plans, réglages de caméra, montage calé sur la musique, bruitages,
+  couleurs, export, contrôle avant publication. Outil `outils_montage.py` (commandes `temps`, `monter`, `controle`).
+- `montage-face-camera` : nettoyer une prise parlée (méthode « reprise »), retirer les blancs, sous-titres. Outil `monter_prise.py`.
+- `finance-entreprise` : lire, expliquer, construire des comptes (bilan, résultat, trésorerie, BFR, marge, TVA, Excel).
+- `carriere-finance` : CV, entretien, salaire, certifications, LinkedIn.
+- `argent-perso` : budget, épargne de précaution, intérêts composés, ETF (information générale, jamais un conseil personnalisé).
+- `ia-pratique` : usages concrets de l'IA, consignes prêtes à copier, lancer une appli, projets qui rapportent.
+Agents : `analyste-financier`, `coach-entretien`, `relecteur-montage` (second regard avant de publier une vidéo).
+Règles : les chiffres (taux, plafonds, salaires, prix) datent de fin 2026, à revérifier avant une décision ; jamais de musique
+prise sur YouTube ; tout calcul se fait avec du code ; les règles propres à ce dépôt passent avant ces skills.
