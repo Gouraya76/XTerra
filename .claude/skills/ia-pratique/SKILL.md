@@ -8,6 +8,7 @@ description: Se servir de l'IA comme un professionnel : choisir ses outils et ab
 Savoir tiré de l'analyse complète des vidéos de @koeurtis77kg (consultant finance qui a construit et lancé son appli Numéra avec Claude), vérifié et annoté. Détail dans `references/` :
 - `fiche-ia.md` : outils et prix, méthodes pas à pas, projets chiffrés, risques, métiers.
 - `lancement-appli.md` : le lancement de Numéra jour par jour (modèle à suivre pour une appli de Jilani).
+- `astuces-ia-hippo.md` : astuces vues chez @hippo_vlt (Projets et mémoire de ChatGPT, prompt simple contre prompt « optimisé », planche de personnage manga avec Gemini, prototypes de jeux avec Google AI Studio, cadeaux faits avec l'IA, catalogues de skills à vérifier).
 
 ## Règles de réponse
 

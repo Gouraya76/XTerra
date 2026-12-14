@@ -22,3 +22,19 @@ Skills à lire avant d'agir dans ces domaines :
 Agents : `analyste-financier`, `coach-entretien`, `relecteur-montage` (second regard avant de publier une vidéo).
 Règles : les chiffres (taux, plafonds, salaires, prix) datent de fin 2026, à revérifier avant une décision ; jamais de musique
 prise sur YouTube ; tout calcul se fait avec du code ; les règles propres à ce dépôt passent avant ces skills.
+
+## Savoir-faire appris de @hippo_vlt (14/12/2026, demande de Jilani)
+Jilani a fait analyser les 305 vidéos de @hippo_vlt (créateur d'une agence d'IA qui fait tourner son entreprise avec des agents Claude)
+et veut que **toutes les sessions s'en servent chaque fois que c'est utile**.
+- `systeme-agents` : organiser les agents comme une entreprise (tâche de plus d'1 h/jour → skill → agent, un chef par agent,
+  mémoire partagée datée, une conversation par agent, routines : point du jour, vérificateur de nuit, revue du dimanche,
+  clés secrètes jamais dans le chat, AGENTS.md importé par CLAUDE.md, écrire un skill solide).
+- `conseil-decision` : réunir un conseil d'agents (argent, bon sens, vision, marketing, technique, avocat du diable, mémoire)
+  pour les grosses décisions seulement ; rien n'est envoyé ni payé pendant un conseil.
+- `marque-perso-organique` : trouver des clients sans publicité (preuve à l'écran, accroches, mot à commenter, rendez-vous,
+  avis clients), écrire sans que ça sente l'IA, ne jamais dépendre d'une seule plateforme.
+- `ia-pratique` (complété) : astuces Projets/mémoire, prompts simples, prototypes gratuits avec Google AI Studio.
+Agents : `verificateur-go` (avant de dire « c'est fait », ouvre le vrai résultat et rend GO ou NO-GO),
+`avocat-du-diable` (attaque un plan avant une décision), `gardien-memoire` (dit ce que les notes disent déjà, avec fichier et date).
+**Règle ajoutée** : avant d'annoncer à Jilani qu'un travail important est fini, appelle `verificateur-go` quand c'est possible.
+Les règles propres à ce dépôt passent avant ces skills.
