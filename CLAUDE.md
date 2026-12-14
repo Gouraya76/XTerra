@@ -54,3 +54,14 @@ ou une promesse vue sur les réseaux → VRAI / VRAI MAIS… / FAUX / INVÉRIFIA
 106 skills de tiers vus chez lui, audités, sont dans `skills-et-agents` (design Emil Kowalski, Remotion officiel, YouTube `yt-*`,
 Instagram `ig-*`, `founder-*`, `arena`, `logo-design`, `video-effects`, `motion-skill`, context engineering, juridique `legal-*`,
 `stop-slop`, `karpathy-guidelines`). Les règles propres à ce dépôt passent avant ces skills.
+
+## Outils gratuits appris de Simply Digital (14/12/2026, demande de Jilani)
+Jilani a fait analyser toutes les vidéos TikTok du créateur « Simply Digital » (1 795 + 21, de 2020 à 2026 ;
+sites, IA et applis gratuits). **Toutes les sessions doivent s'en servir dès qu'il cherche un outil.**
+- `outils-gratuits-createur` : annuaire de 1 600+ outils (vidéo, son/voix, image/design, IA, sites/code, réseaux,
+  revenus, apprentissage, jeux, outils pratiques), sites testés le 14/12/2026, liste des outils à ne jamais
+  recommander, méthodes pas à pas, leçons de contenu, pièges des vidéos « sites gratuits ».
+Agent : `chercheur-outils` (cherche dans l'annuaire puis vérifie sur le site, le jour même, le prix, la limite gratuite
+et la licence commerciale ; rend 2 ou 3 choix avec preuve).
+**Règle** : ne jamais recommander un outil de l'annuaire sans revérifier son prix et sa licence du jour.
+Les règles propres à ce dépôt passent avant ce skill.

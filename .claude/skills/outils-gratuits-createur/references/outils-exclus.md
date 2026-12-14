@@ -1,0 +1,95 @@
+# Outils exclus de l'annuaire
+
+Ne les recommande pas sans vérification complète. Deux raisons : site qui ne répond plus (le 14/12/2026), ou outil à risque (piratage, contournement de paiement, clonage de voix ou de visage, pistage de personnes, crypto en prévente, suppression de filigrane).
+
+## À risque (ne jamais recommander)
+
+- 123apps – Remove Logo from Video (123apps.com (video tools)) : RISQUE : l'exemple retire le filigrane « NextUpdates » d'une vidéo d'un tiers (Shaq / James Corden) = droits d'auteur
+- 12ft Ladder (12ft.io/<URL>) : légalité/droit d'auteur discutable ; Economist cité
+- 12ft.io (12ft.io) : Contournement de murs payants : zone grise légale/éthique
+- Archive.today (archive.vn) (archive.vn / archive.today) : sert à contourner des paywalls (zone grise); site à fiabilité variable
+- FakeYou (Vocodes) (fakeyou.com) : RISQUE : voix de personnes réelles, droit à la voix / image ; usage commercial à proscrire
+- Film IA « niveau 200 M$ » (outil non nommé) (illisible) : Probable Seedance 2.0 ; aucune info dite ; présence d'un sosie de personnalité politique : deepfake
+- MyAbandonware (myabandonware.com) : « Abandonware » = zone grise du droit d'auteur : télécharger peut être illégal selon le jeu
+- PDF Drive (pdfdrive.com) : RISQUE : beaucoup de livres piratés (droits d'auteur)
+- Supawork AI (supawork.ai) : outil "kissing video" = deepfake, risque éthique ; données photo à protéger
+- WatermarkRemover.io (PixelBin) (watermarkremover.io) : Risque de droits d'auteur (§5)
+- Windscribe (extension VPN) (windscribe.com) : RISQUE : contourner la géolocalisation de Netflix viole ses conditions d'utilisation ; « il te faut un compte Netflix »
+- archive.vn (archive.today) (archive.vn) : Souvent utilisé pour contourner des paywalls (non dit ici) ; zone grise
+
+## Site injoignable le 14/12/2026 (peut-être fermé ou renommé)
+
+- Analisa.io (dit « Analysa ») (analisa.io) : réponse URLError
+- Artificial Printer (artificialprinter.com) : réponse 404
+- Ausmium (ausmium.com) : réponse URLError
+- BNK Space (designs interactifs) (bnk.space) : réponse URLError
+- Bit.ai (bit.ai) : réponse URLError
+- ChatEDU (chatedu.ai) : réponse URLError
+- ClickASnap (clicksnap.com) : réponse URLError
+- CostGPT (costgpt.ai) : réponse URLError
+- Cours OpenLearn / FutureLearn (Open University) (openlearn.com) : réponse URLError
+- DALL-E 2 (edit image) (labs.openai.com) : réponse URLError
+- Debuild (debuild.app) : réponse URLError
+- Deep Nostalgia AI (deepnostalgia.ai) : réponse URLError
+- Discuver (« discover.com » en parole) (discuver.com) : réponse URLError
+- FlexJobs (flexjobs.com) : réponse TimeoutError
+- Flicky (flicky.ai) : réponse URLError
+- GitHub / Kaggle / Hugging Face / Devpost / Notion portfolio (github.com) : réponse 400
+- GitHub Copilot (github.com) : réponse 400
+- GitHub Foundations Certification (github.com) : réponse 400
+- Graphberry (graphberry.com) : réponse 406
+- Générateur Ghibli vidéo (site n°2, nom incertain) (photo.com) : réponse URLError
+- H-Supertools (h-supertools.com) : réponse URLError
+- HitFilm (fxhome.com) : réponse 530
+- HitFilm Express (fxhome.com) : réponse 530
+- ImageAmigo (imageamigo.com) : réponse TimeoutError
+- Imagica.ai (imagica.ai) : réponse 502
+- Investopedia (investopedia.com) : réponse 402
+- Learn Languages (parcours visuel) (learnlanguage.com) : réponse URLError
+- Lovo AI (lovo.ai) : réponse 402
+- LumaFusion (lumafusion.com) : réponse URLError
+- Magic Eraser (magicereaser.io) : réponse URLError
+- Mikrotakt (mikrotakt.app) : réponse URLError
+- Mirage (Decart) (mirage.decart.ai) : réponse URLError
+- Mocha (getmocha.com) : réponse URLError
+- NiceAds (niceads.co) : réponse 404
+- Omagic AI (omagicai.com) : réponse URLError
+- Open Library (openlibrary.org) : réponse URLError
+- OpenAlternative (nom approximatif) (ative.io) : réponse URLError
+- OpenUI (openui.fly.dev) : réponse URLError
+- PDF24 (en.pdf24.org) : réponse URLError
+- Pareto.AI (pareto.ai) : réponse URLError
+- Phonesites (phonesites.co) : réponse URLError
+- RTP Social Genie (rtpsocialgenie.com) : réponse URLError
+- Rationale (rationale.ai) : réponse 406
+- Revolancer (revolancer.com) : réponse URLError
+- RockAuto (rockauto.com) : réponse URLError
+- SEO Mini Kit (seominikit.com) : réponse URLError
+- Site agrégateur de ressources gratuites (nom incertain, « …learninglist.org ») (learninglist.org) : réponse URLError
+- Site d'outils gratuits populaires (JSON, PDF, Word, OCR…) (iwise.com) : réponse TimeoutError
+- Skillify (skillify-ai.com) : réponse URLError
+- Skillify AI (skillify-ai.com) : réponse URLError
+- Snazzy AI (snazzy.ai) : réponse 404
+- Spoken.io (spoken.io) : réponse 402
+- StarsHunt (stars-hunt.ai) : réponse URLError
+- Startup.ai (startup.ai) : réponse 402
+- Startupdeck (startupdeck.io) : réponse URLError
+- Threed (Threed.io) (threed.io) : réponse URLError
+- Thumbs.tv (thumbs.tv) : réponse URLError
+- Tiny Acquisitions (tinyacquisitions.com) : réponse URLError
+- TokBoard (tokboard.com) : réponse 530
+- Tome (tome.app) : réponse 404
+- Tribescaler (tribescaler.com) : réponse URLError
+- Trimmr.ai (trimmr.ai) : réponse URLError
+- TryMyUI (trymyui.com) : réponse 404
+- Typemotion (Style.io) (style.io) : réponse URLError
+- VibeInfluencer.io (vibeinfluencer.io) : réponse URLError
+- Viral (vérificateur de scripts) (virality.ai.net) : réponse URLError
+- Vowel (vowel.com) : réponse URLError
+- Waveformer (waveformer.replicate.dev) : réponse URLError
+- ZeBrand (zebranding.com) : réponse URLError
+- Zuptitle (zuptitle.com) : réponse URLError
+- ecommerceranker.com (ecommerceranker.com) : réponse URLError
+- learninglist.org (learninglist.org) : réponse URLError
+- ni3.app (ni3.app) : réponse URLError
+- viralidea.net (viralidea.net) : réponse URLError
