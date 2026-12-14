@@ -65,3 +65,11 @@ Agent : `chercheur-outils` (cherche dans l'annuaire puis vérifie sur le site, l
 et la licence commerciale ; rend 2 ou 3 choix avec preuve).
 **Règle** : ne jamais recommander un outil de l'annuaire sans revérifier son prix et sa licence du jour.
 Les règles propres à ce dépôt passent avant ce skill.
+
+## Musculation appris de Jared Dupere (14/12/2026, demande de Jilani)
+Jilani a fait analyser les 659 vidéos TikTok du coach Jared Dupere (@jaredduperefitness) pour obtenir un programme
+« aesthetic » ultra détaillé (86 kg, 1,78 m, 7 séances par semaine, perdre du gras et prendre du muscle).
+- `muscu-aesthetic` : son programme complet (5 séances de muscu + 2 légères, chaque séance détaillée, 12 semaines,
+  nutrition chiffrée, suivi, sécurité) + tout le savoir de Jared avec les numéros de vidéos.
+Agent : `coach-muscu` (bilan de la semaine à partir du carnet : quoi augmenter, garder, alléger, calories).
+Jamais de charges extrêmes, de stéroïdes ni de produits. Les règles propres à ce dépôt passent avant ce skill.
