@@ -20,8 +20,8 @@ Skills à lire avant d'agir dans ces domaines :
 - `argent-perso` : budget, épargne de précaution, intérêts composés, ETF (information générale, jamais un conseil personnalisé).
 - `ia-pratique` : usages concrets de l'IA, consignes prêtes à copier, lancer une appli, projets qui rapportent.
 Agents : `analyste-financier`, `coach-entretien`, `relecteur-montage` (second regard avant de publier une vidéo).
-Règles : les chiffres (taux, plafonds, salaires, prix) datent de fin 2026, à revérifier avant une décision ; jamais de musique
-prise sur YouTube ; tout calcul se fait avec du code ; les règles propres à ce dépôt passent avant ces skills.
+Règles : les chiffres (taux, plafonds, salaires, prix) datent de fin 2026, à revérifier avant une décision ; musique de YouTube autorisée (décision de Jilani du 14/12/2026, y compris la bibliothèque audio de YouTube Studio) :
+vérifier la licence du titre avant une vidéo monétisée (risque de réclamation Content ID) ; tout calcul se fait avec du code ; les règles propres à ce dépôt passent avant ces skills.
 
 ## Savoir-faire appris de @hippo_vlt (14/12/2026, demande de Jilani)
 Jilani a fait analyser les 305 vidéos de @hippo_vlt (créateur d'une agence d'IA qui fait tourner son entreprise avec des agents Claude)
