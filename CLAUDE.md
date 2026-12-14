@@ -38,3 +38,19 @@ Agents : `verificateur-go` (avant de dire « c'est fait », ouvre le vrai résul
 `avocat-du-diable` (attaque un plan avant une décision), `gardien-memoire` (dit ce que les notes disent déjà, avec fichier et date).
 **Règle ajoutée** : avant d'annoncer à Jilani qu'un travail important est fini, appelle `verificateur-go` quand c'est possible.
 Les règles propres à ce dépôt passent avant ces skills.
+
+## Savoir-faire appris de @le_raphine (14/12/2026, demande de Jilani)
+Jilani a fait analyser les 176 vidéos de @le_raphine (astuces IA, Claude, Gemini, ChatGPT, PC, téléphone, outils gratuits)
+et veut que **toutes les sessions s'en servent chaque fois que c'est utile**.
+- `astuces-numeriques` : astuces PC Windows 11, Android Samsung, Gmail, WhatsApp, YouTube, vie privée (effacer ses données, RGPD),
+  sécurité des comptes, outils et sites gratuits, IA hors ligne. Chaque astuce a un statut ✅ vérifié / ⚠️ à vérifier / ❌ faux.
+- `prompts-codes-ia` : ~130 prompts mot pour mot (Claude, ChatGPT, Gemini) et la vérité sur les « codes secrets » (ce sont des mots
+  de style, pas des commandes : chacun a sa phrase claire) ; économiser son quota Claude (MarkItDown, Graphify, caveman).
+- `video-astuce-tech` : faire des vidéos d'astuces IA/tech qui font des vues (chiffres réels : appli de tous les jours et démo
+  visible = beaucoup de vues ; liste de plugins, sponsorisé, actu = peu ; republier la même vidéo ×0,44, nouvelle accroche ×1,18).
+Agents : `inspecteur-outils` (AVANT d'installer un skill, plugin, dépôt, appli ou connecteur vu sur les réseaux : existe ? gratuit ?
+doublon ? sûr ? → INSTALLER / PC SEULEMENT / OPTIONNEL / NON) et `verificateur-astuce` (AVANT d'utiliser ou de filmer une astuce
+ou une promesse vue sur les réseaux → VRAI / VRAI MAIS… / FAUX / INVÉRIFIABLE).
+106 skills de tiers vus chez lui, audités, sont dans `skills-et-agents` (design Emil Kowalski, Remotion officiel, YouTube `yt-*`,
+Instagram `ig-*`, `founder-*`, `arena`, `logo-design`, `video-effects`, `motion-skill`, context engineering, juridique `legal-*`,
+`stop-slop`, `karpathy-guidelines`). Les règles propres à ce dépôt passent avant ces skills.
