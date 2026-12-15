@@ -73,3 +73,9 @@ Jilani a fait analyser les 659 vidéos TikTok du coach Jared Dupere (@jaredduper
   nutrition chiffrée, suivi, sécurité) + tout le savoir de Jared avec les numéros de vidéos.
 Agent : `coach-muscu` (bilan de la semaine à partir du carnet : quoi augmenter, garder, alléger, calories).
 Jamais de charges extrêmes, de stéroïdes ni de produits. Les règles propres à ce dépôt passent avant ce skill.
+
+## 3D gratuite appris de @zorkyz (15/12/2026, demande de Jilani)
+Analyse des 127 publications TikTok de @zorkyz (= Instagram @zorkyz_, graphiste 3D/photo).
+- `blender-3d-gratuit` : faire de la 3D gratuitement avec Blender (déjà installé sur le PC de Jilani et pilotable par
+  Claude via MCP for Blender), extensions et ressources gratuites vérifiées le 15/12/2026 (prix, licence, installation),
+  payantes signalées avec leur prix. Jamais de version piratée. Les règles propres à ce dépôt passent avant ce skill.
