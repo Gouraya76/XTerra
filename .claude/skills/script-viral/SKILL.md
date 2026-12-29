@@ -49,12 +49,12 @@ Pas de réponse à 1 ou 3 : cherche encore de la matière. Aucune tournure ne sa
 Une accroche n'a qu'un rôle : que la personne qui fait défiler **décide de rester**. Il lui faut 2 choses : le **sujet clair** et une **curiosité qui la vise**. Si elle rate, c'est une de ces 4 erreurs :
 1. **Retard** : le sujet doit tomber dans la 1re ou la 2e seconde. Couper tout ce qui précède (« alors aujourd'hui », « c'est dingue ce qui vient de se passer »). Bannir « regardez ça », « vous n'allez pas y croire » sans sujet derrière : avec une voix de synthèse, il n'y a ni visage ni émotion pour rattraper une phrase vague.
 2. **Confusion** : sujet → action → résultat, voix active, mots qu'un enfant de 11 ans comprend. Relire l'accroche seule : si elle peut se comprendre de 2 façons, réécrire (surtout en actu, où un double sens fabrique une fausse info). Si besoin, consigne à Claude : « garde exactement le même sens, réécris pour qu'un enfant de 11 ans comprenne du premier coup ».
-3. **Hors sujet pour lui** : « tu » plutôt que « je » dans l'accroche (« Si tu perds des heures sur tes sous-titres… » et pas « J'ai galéré… »). Viser un besoin plutôt qu'un « bon à savoir » : « si ta batterie se vide l'hiver, fais ça » bat « 3 tendances des voitures électriques ».
-4. **Pas assez de curiosité** : un **contraste A contre B**. A = ce que le public croit ou fait déjà, B = ta version, plus rapide, moins chère, inattendue. Soit dit (« La plupart des gens font A, mais B… »), soit sous-entendu quand A est évident pour la niche (« Pour traduire une vidéo, cette appli est 5 fois plus rapide »).
+3. **Hors sujet pour lui** : dans une vidéo qui sert le spectateur (astuce, conseil), « tu » plutôt que « je » (« Si tu perds des heures sur tes sous-titres… » et pas « J'ai galéré… »). Un « je » marche quand c'est une histoire vécue avec un détail précis (« J'avais 5 500 euros hier sur mon compte », charpente de la facture). Viser un besoin plutôt qu'un « bon à savoir » : « si ta batterie se vide l'hiver, fais ça » bat « 3 tendances des voitures électriques ».
+4. **Pas assez de curiosité** : un **contraste A contre B**. A = ce que le public croit ou fait déjà, B = ta version, plus rapide, moins chère, inattendue. Soit dit (« La plupart des gens font A, mais B… »), soit sous-entendu quand A est évident pour la niche (« Pour traduire une vidéo, cette appli est 5 fois plus rapide »). Le chiffre doit être vrai et vérifié, jamais inventé pour l'accroche.
 Forme : **l'accroche tient en 2 ou 3 phrases** (le sujet, puis le contraste), parfois une seule.
 **Accroche visuelle** : la 1re image montre déjà ce que dit la voix (l'extrait clé, la voiture, l'écran de l'appli en action), un seul élément au centre, texte lisible qui ne cache ni le visage ni l'objet. Kallaway dit qu'elle est « 10 fois plus efficace » que l'audio seul : c'est son avis, pas une mesure.
 **Angle rare** (« story lens ») : sur un sujet que tout le monde traite (sortie de film, grosse actu), lister les angles évidents puis en prendre un rare. Exemple de Kallaway : sur Taylor Swift au Super Bowl, il a choisi l'effet sur le business de la NFL, pas sa tenue.
-**Méthode** : écrire d'abord la **dernière phrase** (celle qu'on aurait envie de répéter à un ami), puis la 1re, puis le milieu. En vidéo courte qui tourne en boucle, la dernière phrase peut lancer la 1re.
+**Méthode** : écrire tôt la **dernière phrase** (celle qu'on aurait envie de répéter à un ami) ; Kallaway l'écrit avant tout, puis la 1re, puis le milieu (voir §4, étape 1). En vidéo courte qui tourne en boucle, la dernière phrase peut lancer la 1re.
 Quand une vidéo fait peu de vues, **retravailler d'abord l'accroche** (heyDominik, d'après un résumé de sa vidéo, pas la vidéo elle-même).
 
 ## 3. Faire parler une personne
@@ -72,7 +72,7 @@ Quand une vidéo fait peu de vues, **retravailler d'abord l'accroche** (heyDomin
 **Test du témoin** : enlève tous les « bah » et « en gros ». S'il reste au moins un détail que seul un témoin pouvait donner, le script tient. Sinon retourne à la question 3.
 
 ## 4. Méthode
-1. Répondre aux 5 questions, choisir une charpente (ou aucune).
+1. Répondre aux 5 questions (la 5e donne la dernière phrase : l'écrire tout de suite), choisir une charpente (ou aucune).
 2. Écrire 10 premières phrases vraiment différentes (angles différents, pas 10 formulations). Garder celle qu'on comprend du premier coup et qui laisse une question. Modèles : `references/accroches.md`.
 3. Écrire d'une traite comme si on racontait l'histoire à un ami, puis trier chaque phrase : **garder, simplifier, dégager**.
 4. Lancer `python3 .claude/skills/script-viral/verifier_script.py script.txt 190` (dernier chiffre : débit de la voix). Relire chaque point signalé et décider ; ce ne sont pas des ordres. Ne jamais ajouter un « mais » pour faire taire l'outil.

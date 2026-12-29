@@ -83,7 +83,7 @@ Son compte Instagram de 7 000 abonnés a été suspendu (« intégrité des comp
 - Annoncer des chiffres qu'on ne peut pas prouver ; ses chiffres se contredisent d'une vidéo à l'autre.
 - Les « 5 litres d'eau par jour » et autres conseils santé sans source.
 
-## 9 bis. Construire la marque et la stratégie (Caleb Ralston, cours de 6 h 22 lu en entier le 29/12/2026)
+## 8 bis. Construire la marque et la stratégie (Caleb Ralston, cours de 6 h 22 lu en entier le 29/12/2026)
 Caleb Ralston a travaillé sur les marques de Gary Vee et d'Alex Hormozi. Le cours date de février 2025 : ce qu'il dit des plateformes « en ce moment » est à revérifier. Notes horodatées (346 règles) : `sources/formation-contenu/notes_caleb1.md` à `notes_caleb3.md`.
 **Définition** : une marque = des choses pertinentes **associées exprès, encore et encore**, jusqu'à ce que le public les associe tout seul (Nike ↔ Michael Jordan). Si tu ne choisis pas, le public choisit pour toi.
 **Pour chaque compte, une fois, par écrit** :
@@ -97,7 +97,7 @@ Caleb Ralston a travaillé sur les marques de Gary Vee et d'Alex Hormozi. Le cou
 **Plateformes** : 2 ou 3 au maximum. Chaque mois, une seule reçoit l'effort principal, les autres restent en « entretien », puis on tourne. Même fond partout, mais **l'accroche et le montage changent selon la plateforme** ; poster le même fichier partout à la même heure ne donne aucune raison de suivre ailleurs. Avant de se lancer sur une plateforme, passer du temps à la regarder en notant ce qui marche dans sa niche. Ne jamais dépendre d'une seule (coupure de TikTok de 12 h aux États-Unis en janvier 2025).
 **Rythme et qualité** :
 - « La qualité, c'est le public qui la décide », pas la caméra ni la lumière. Méthode de l'**accordéon** : sur un compte jeune, beaucoup de vidéos simples pour apprendre vite ce qui plaît ; ensuite moins de vidéos, plus de travail sur chacune.
-- Le meilleur rythme est celui qu'on tient des années. Tenir 2 ou 3 mois place déjà dans le 1 % qui n'abandonne pas. « Une vidéo publiée bat une vidéo parfaite. »
+- Le meilleur rythme est celui qu'on tient des années. Selon lui (avis, pas une mesure), la plupart abandonnent après 1 ou 2 semaines et tenir 2 ou 3 mois met déjà devant presque tout le monde. « Une vidéo publiée bat une vidéo parfaite. »
 - Tourner ou enregistrer aux heures où l'on a le plus d'énergie, et protéger ce moment comme un rendez-vous.
 **Mesurer (le plus utile seul)** : la **feuille de multiplicateurs**. Par compte et par format, médiane des vues sur 75 à 90 jours ; chaque vidéo vaut vues ÷ médiane (1,5x = 50 % au-dessus de la normale) ; ne pas juger une vidéo avant **11 jours** ; mettre à jour chaque mois. Chaque mois, prendre le **top 10 %** et chercher ce qu'elles ont toutes en commun, puis le remettre dans les suivantes ; ne pas apprendre des pires. Suivre 2 à 4 chiffres seulement : ceux qui changent ce qu'on fait. Outil : `python3 .claude/skills/marque-perso-organique/mesurer_videos.py compte.csv` (colonnes date,vues,format,titre).
 **Toujours essayer** : sur 10 vidéos, **7 valeurs sûres, 2 variantes** (nouvelle accroche ou nouveau CTA sur un sujet qui a marché), **1 vraiment nouvelle**. Une journée par mois pour 1 ou 2 vidéos très différentes, sans regarder les vues (beaucoup de ses meilleurs formats sont nés comme ça). Garder une liste des « briques » qui ont amélioré les résultats.
@@ -111,7 +111,7 @@ Caleb Ralston a travaillé sur les marques de Gary Vee et d'Alex Hormozi. Le cou
 **Ne vaut que pour une équipe** (pas pour Jilani seul maintenant) : recrutement, intégration 30-60-90, un monteur par plateforme, culture d'équipe, télétravail.
 
 ## 9. Liste de contrôle avant de publier
-- [ ] L'accroche tient en 3 secondes et appartient à une des 7 formules
+- [ ] L'accroche tient en 3 secondes, dit le sujet tout de suite et ouvre une question (formules du §2 et du §8 bis, erreurs de `script-viral` §2 bis)
 - [ ] Il y a une preuve à l'écran (résultat, écran, chiffre vérifiable)
 - [ ] Une seule idée par vidéo, un seul appel à l'action
 - [ ] Le texte passe la règle « ne sent pas l'IA »
