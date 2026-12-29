@@ -1,6 +1,6 @@
 ---
 name: marque-perso-organique
-description: Fait venir des clients et des abonnés sans publicité payante grâce à la marque personnelle (vidéos face caméra, démonstrations d'écran, réponses aux commentaires, mot à commenter qui envoie un message privé, prise de rendez-vous), et fait écrire des textes et des visuels qui ne sentent pas l'IA. À utiliser quand Jilani dit « trouve-moi des clients », « fais-moi une stratégie TikTok/Instagram/LinkedIn », « idée de vidéo face caméra », « une accroche », « tunnel de vente », « avis clients », « ça sent l'IA, réécris », ou prépare une série de vidéos à l'avance.
+description: Construit la marque d'un compte (associations voulues et refusées, histoire, sujets, plateformes, rythme, mesure des vues par la médiane et le top 10 %, méthode 70/20/10, d'après le cours complet de Caleb Ralston) et fait venir des clients et des abonnés sans publicité payante grâce à la marque personnelle (vidéos face caméra, démonstrations d'écran, réponses aux commentaires, mot à commenter qui envoie un message privé, prise de rendez-vous), et fait écrire des textes et des visuels qui ne sentent pas l'IA. À utiliser quand Jilani dit « trouve-moi des clients », « fais-moi une stratégie TikTok/Instagram/LinkedIn », « idée de vidéo face caméra », « une accroche », « tunnel de vente », « avis clients », « ça sent l'IA, réécris », ou prépare une série de vidéos à l'avance.
 ---
 
 # Marque perso et ventes sans publicité (méthode @hippo_vlt, vérifiée)
@@ -83,6 +83,33 @@ Son compte Instagram de 7 000 abonnés a été suspendu (« intégrité des comp
 - Annoncer des chiffres qu'on ne peut pas prouver ; ses chiffres se contredisent d'une vidéo à l'autre.
 - Les « 5 litres d'eau par jour » et autres conseils santé sans source.
 
+## 9 bis. Construire la marque et la stratégie (Caleb Ralston, cours de 6 h 22 lu en entier le 29/12/2026)
+Caleb Ralston a travaillé sur les marques de Gary Vee et d'Alex Hormozi. Le cours date de février 2025 : ce qu'il dit des plateformes « en ce moment » est à revérifier. Notes horodatées (346 règles) : `sources/formation-contenu/notes_caleb1.md` à `notes_caleb3.md`.
+**Définition** : une marque = des choses pertinentes **associées exprès, encore et encore**, jusqu'à ce que le public les associe tout seul (Nike ↔ Michael Jordan). Si tu ne choisis pas, le public choisit pour toi.
+**Pour chaque compte, une fois, par écrit** :
+1. **Brand Journey** (en partant de la fin) : quel résultat je veux ? Pour quoi dois-je être connu pour l'obtenir ? Que dois-je publier pour être connu pour ça ? Que dois-je apprendre pour le faire ?
+2. **Associations** : à quoi on doit penser quand on voit le compte ; et à quoi il ne doit **jamais** être associé (TERA 24 : rumeurs sans source, titres mensongers ; jilani_ia : fausses astuces, « codes secrets »).
+3. **Histoire de la marque** en 3 parties : le déclencheur (ce que je vois que les autres ne voient pas), la conviction (ce que je crois et que les autres ne croient pas), la preuve (ce que je montre chaque jour).
+4. **Le trou de la niche** : qu'est-ce que les gros comptes disent et avec quoi je ne suis pas d'accord ? Qu'est-ce que personne ne traite ?
+**Sujets** : commencer étroit, être excellent sur une seule chose (Gary Vee a été « le gars du vin » pendant des années). **80 % sur le sujet principal, 20 % sur d'autres passions** : chaque passion partagée est une chance de plus qu'un spectateur s'attache. Élargir **par couches** (un sujet voisin), jamais d'un grand écart, et seulement quand le public le demande ou que le sujet est maîtrisé. Ressortir de temps en temps un vieux format qui a marché (la nostalgie marche).
+**Histoires qui marchent le mieux** : l'origine (comment j'ai commencé : la raconter souvent, comme à des inconnus), l'échec avec sa leçon (« les gens font plus confiance à la vulnérabilité qu'au succès »), la réussite (la preuve), la réussite d'un abonné, l'avis contraire à une idée reçue du milieu (poli, sans citer de noms). Cadre souple : accroche → problème précis → parcours avec les ratés (« le milieu en désordre ») → leçon en étapes faciles → appel à l'action qui ne vend pas (« dis-moi en commentaire ce que tu retiens »).
+**Accroches** : 2 à 3 secondes en vidéo courte. Ses 3 types : l'avis à contre-courant, l'attente cassée, la question qui fait réfléchir. Le « fait surprenant » s'use.
+**Plateformes** : 2 ou 3 au maximum. Chaque mois, une seule reçoit l'effort principal, les autres restent en « entretien », puis on tourne. Même fond partout, mais **l'accroche et le montage changent selon la plateforme** ; poster le même fichier partout à la même heure ne donne aucune raison de suivre ailleurs. Avant de se lancer sur une plateforme, passer du temps à la regarder en notant ce qui marche dans sa niche. Ne jamais dépendre d'une seule (coupure de TikTok de 12 h aux États-Unis en janvier 2025).
+**Rythme et qualité** :
+- « La qualité, c'est le public qui la décide », pas la caméra ni la lumière. Méthode de l'**accordéon** : sur un compte jeune, beaucoup de vidéos simples pour apprendre vite ce qui plaît ; ensuite moins de vidéos, plus de travail sur chacune.
+- Le meilleur rythme est celui qu'on tient des années. Tenir 2 ou 3 mois place déjà dans le 1 % qui n'abandonne pas. « Une vidéo publiée bat une vidéo parfaite. »
+- Tourner ou enregistrer aux heures où l'on a le plus d'énergie, et protéger ce moment comme un rendez-vous.
+**Mesurer (le plus utile seul)** : la **feuille de multiplicateurs**. Par compte et par format, médiane des vues sur 75 à 90 jours ; chaque vidéo vaut vues ÷ médiane (1,5x = 50 % au-dessus de la normale) ; ne pas juger une vidéo avant **11 jours** ; mettre à jour chaque mois. Chaque mois, prendre le **top 10 %** et chercher ce qu'elles ont toutes en commun, puis le remettre dans les suivantes ; ne pas apprendre des pires. Suivre 2 à 4 chiffres seulement : ceux qui changent ce qu'on fait. Outil : `python3 .claude/skills/marque-perso-organique/mesurer_videos.py compte.csv` (colonnes date,vues,format,titre).
+**Toujours essayer** : sur 10 vidéos, **7 valeurs sûres, 2 variantes** (nouvelle accroche ou nouveau CTA sur un sujet qui a marché), **1 vraiment nouvelle**. Une journée par mois pour 1 ou 2 vidéos très différentes, sans regarder les vues (beaucoup de ses meilleurs formats sont nés comme ça). Garder une liste des « briques » qui ont amélioré les résultats.
+**Communauté** :
+- Quand la même question revient plusieurs fois en commentaires ou en messages, en faire une vidéo qui **commence directement par la réponse**, sans « vous êtes nombreux à m'avoir demandé ».
+- Répondre soi-même aux commentaires.
+- Faire voter entre 2 versions, reprendre les vidéos des abonnés, créer des blagues internes.
+- Les sondages « je fais quoi ensuite ? » sont trop vagues : lire plutôt les vraies questions.
+**Format récurrent** : penser « série Netflix » plutôt que coup viral (un rendez-vous fixe, rangé en playlist).
+**Argent (plus tard)** : la confiance d'abord. « Partage le savoir, vends l'exécution » : donner les vraies méthodes gratuitement ; plus on donne, plus on crée de demande. Une seule offre au début. Échelle : contenu gratuit → guide gratuit contre un e-mail (pour ne plus dépendre de l'algorithme) → petite offre de 10 à 100 € → plus tard, offres plus chères. Affiliation seulement pour ce qu'on utilise vraiment. Avant chaque action pour gagner de l'argent : « est-ce que ça augmente ou baisse la confiance ? » Si ça la baisse, non.
+**Ne vaut que pour une équipe** (pas pour Jilani seul maintenant) : recrutement, intégration 30-60-90, un monteur par plateforme, culture d'équipe, télétravail.
+
 ## 9. Liste de contrôle avant de publier
 - [ ] L'accroche tient en 3 secondes et appartient à une des 7 formules
 - [ ] Il y a une preuve à l'écran (résultat, écran, chiffre vérifiable)
@@ -90,4 +117,6 @@ Son compte Instagram de 7 000 abonnés a été suspendu (« intégrité des comp
 - [ ] Le texte passe la règle « ne sent pas l'IA »
 - [ ] Musique, voix et images : droits connus
 - [ ] Aucune donnée personnelle, aucun mot de passe, aucune clé, aucun client visible à l'écran (images vérifiées une par une)
+- [ ] L'accroche est adaptée à la plateforme où la vidéo part (pas le même fichier partout à la même heure)
+- [ ] La vidéo renforce les associations voulues du compte, et aucune association refusée
 - [ ] Jilani a validé avant publication (rien ne part tout seul)

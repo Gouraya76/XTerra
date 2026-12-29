@@ -1,0 +1,12 @@
+# Exemple : histoire de monstre n° 2 (pas encore validé par Jilani)
+## Avant (médiane 6 mots par phrase)
+Le monstre de mon village ne mange que les gens seuls. Alors ici, tout se fait à 2. On va aux toilettes à 2. On dort à 2 par lit. Le boulanger a un apprenti qui pétrit la même pâte que lui. Les célibataires ont un ami de garde, payé par la mairie. Mon meilleur ami, c'est Tom. On est attachés par une corde rouge depuis nos 5 ans. On fait tout ensemble, même les disputes. Le monstre, lui, vit dans la forêt. Chaque nuit, il passe devant les fenêtres et il compte. Toujours 2. Toujours 2. Ce soir, Tom et moi, on s'est disputés pour une carte Pokémon. Il a dit : « Je te déteste. » Et il a coupé la corde. Il est parti en courant dans la rue. Moi, j'étais seul dans la chambre. Je l'ai entendu dehors, le monstre. Ses pas se sont arrêtés devant ma fenêtre. J'ai fermé les yeux. Et puis j'ai senti une main dans la mienne. Tom était revenu, essoufflé. Il a dit : « Je te déteste toujours, mais pas assez. » Le monstre est reparti. Ce matin, on a refait la corde. Plus courte. Mais il y a un problème. Ce matin, dans le village, on a compté 301 personnes. Hier, on était 300.
+
+## Après (médiane 12)
+Le monstre de mon village, il ne mange que les gens seuls, donc chez nous on fait tout à 2. On dort à 2, on va aux toilettes à 2, et le boulanger paye un apprenti juste pour pétrir la même pâte que lui. Moi, mon double, c'est Tom. On a la même corde rouge autour du poignet depuis nos 5 ans. Et chaque nuit, le monstre passe devant les fenêtres et il compte. Toujours 2. Sauf que ce soir, Tom et moi, on s'est disputés pour une carte Pokémon, une Dracaufeu, même pas brillante. Il a pris les ciseaux de la cuisine, il a coupé la corde, et il est parti en claquant la porte. Du coup j'étais seul dans la chambre, et dehors, les pas se sont arrêtés. Juste devant ma fenêtre. Je me suis dit, bouge pas, il va croire que Tom dort. Mais il recomptait. J'ai fermé les yeux, et là, j'ai senti une main dans la mienne. J'ai serré tellement fort que j'ai pas osé regarder. Les pas sont repartis, alors j'ai dit : « T'es revenu ? » Et la voix de Tom m'a répondu, mais de l'autre bout de la rue.
+
+## Ce qui a changé
+- Phrases de longueurs mélangées, reliées par des causes (donc, sauf que, du coup, mais).
+- Détails concrets : la Dracaufeu même pas brillante, les ciseaux de la cuisine.
+- Pensée jouée : « Je me suis dit, bouge pas, il va croire que Tom dort. »
+- La fin répond à la question (à qui est la main ?) sur la dernière phrase, et s'arrête.
